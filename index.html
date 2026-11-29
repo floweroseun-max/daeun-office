@@ -96,6 +96,25 @@ h1{font-size:19px;margin:0;letter-spacing:-.4px;color:#4A2E17;font-weight:800;li
   background:rgba(255,255,255,.75);border:1px solid rgba(183,138,48,.3);
   padding:6px 10px;border-radius:999px;white-space:nowrap;
 }
+/* ---------- budget shortcut ---------- */
+.budget-link{
+  margin-top:-2px;padding:9px 12px;gap:10px;
+  background:linear-gradient(135deg,#F3F8EB 0%,#DFEDD2 56%,#CDE3BC 100%);
+  border-color:rgba(94,138,74,.32);
+  box-shadow:0 7px 18px rgba(94,138,74,.14), inset 0 1px 0 #FDFFF7;
+}
+.budget-link:active{box-shadow:0 3px 10px rgba(94,138,74,.18)}
+.budget-link .sico{
+  width:34px;height:34px;font-size:17px;
+  background:radial-gradient(circle at 34% 28%,#FBFFF4,#DDEDCB 70%,#C3DCAE);
+  border-color:rgba(94,138,74,.24);
+}
+.budget-link .stxt b{font-size:13px;color:#33501F}
+.budget-link .stxt span{font-size:10.5px;color:#5D7C43}
+.budget-link .sgo{
+  font-size:11px;color:#3C5C24;
+  background:rgba(255,255,255,.8);border-color:rgba(94,138,74,.3);
+}
 footer .flink{color:#A08A78;text-decoration:none;font-weight:800}
 
 /* ---------- tabs ---------- */
@@ -412,6 +431,15 @@ footer a{color:#A08A78}
     <span class="sgo">바로가기 →</span>
   </a>
 
+  <a class="studio-link budget-link" href="./budget/" aria-label="심플 가계부 열기">
+    <span class="sico" aria-hidden="true">📒</span>
+    <span class="stxt">
+      <b>심플 가계부</b>
+      <span>수입 · 고정비 · 지출 · 저축 기록</span>
+    </span>
+    <span class="sgo">바로가기 →</span>
+  </a>
+
   <nav class="tabs" id="tabs">
     <button class="tab on" data-tab="map">🗺️ 오피스 맵</button>
     <button class="tab" data-tab="meeting">💬 회의실</button>
@@ -599,7 +627,7 @@ footer a{color:#A08A78}
   <footer>
     다은님 비서실 · 클레이 오피스 + 3사 AI 연동<br>
     <a href="https://github.com/floweroseun-max/daeun-office" target="_blank" rel="noopener">github.com/floweroseun-max/daeun-office</a>
-    <br><a class="flink" href="./studio/">🎬 쇼츠 스튜디오</a>
+    <br><a class="flink" href="./studio/">🎬 쇼츠 스튜디오</a> · <a class="flink" href="./budget/">📒 심플 가계부</a>
   </footer>
 </div>
 
